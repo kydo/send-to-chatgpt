@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- Bundle Identifier -->
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	
+	<!-- アクセシビリティ権限の説明 -->
+	<key>NSAppleEventsUsageDescription</key>
+	<string>このアプリは、選択したテキストをChatGPTアプリに送信するために、キーボードイベントをシミュレートする必要があります。</string>
+	
+	<!-- 通知権限の説明 -->
+	<key>NSUserNotificationsUsageDescription</key>
+	<string>このアプリは、エラーや重要な情報を通知するために通知機能を使用します。</string>
+	
+	<!-- Dockアイコンを非表示にする（メニューバーアプリとして動作） -->
+	<key>LSUIElement</key>
+	<true/>
+	
+	<!-- macOSサービスの設定 -->
+	<key>NSServices</key>
+	<array>
+		<dict>
+			<key>NSMenuItem</key>
+			<dict>
+				<key>default</key>
+				<string>Send to ChatGPT</string>
+			</dict>
+			<key>NSMessage</key>
+			<string>sendTextToChatGPT</string>
+			<key>NSPortName</key>
+			<string>GPTTextSender</string>
+			<key>NSSendTypes</key>
+			<array>
+				<string>public.utf8-plain-text</string>
+			</array>
+		</dict>
+	</array>
+</dict>
+</plist>

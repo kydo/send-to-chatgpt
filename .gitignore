@@ -1,0 +1,13 @@
+# macOS
+.DS_Store
+
+# Xcode
+*.xcodeproj/project.xcworkspace/
+*.xcodeproj/xcuserdata/
+DerivedData/
+.build/
+*.xcworkspace
+
+# Swift Package Manager
+.swiftpm/
+Packages/
